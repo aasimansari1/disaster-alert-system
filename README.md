@@ -64,14 +64,6 @@
 
 ---
 
-## 📸 Screenshots
-
-| Live Map View | Alert Details |
-|:---:|:---:|
-| ![Map](client/public/map.png) | ![Detail](client/public/detail.png) |
-
----
-
 ## ⚡ Quick Start
 
 ```bash
